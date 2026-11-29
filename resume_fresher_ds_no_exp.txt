@@ -1,0 +1,8 @@
+Karan Patel
+Skills
+Python, SQL, pandas, numpy, scikit-learn, statistics, matplotlib
+Projects
+- Customer churn prediction with scikit-learn and pandas
+- Sales dashboard using SQL and matplotlib
+Education
+B.Sc in Statistics, 2023 - 2026

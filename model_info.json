@@ -1,0 +1,31 @@
+{
+ "selected": "Random Forest",
+ "best_params": {
+  "max_depth": 8,
+  "max_features": 0.5,
+  "min_samples_leaf": 15,
+  "n_estimators": 200
+ },
+ "baseline_thresholds": [
+  0.041232555139820076,
+  0.09060281303896266
+ ],
+ "meta": {
+  "cv": {
+   "best_params": {
+    "max_depth": 8,
+    "max_features": 0.5,
+    "min_samples_leaf": 15,
+    "n_estimators": 200
+   },
+   "cv_f1_macro": 0.7364,
+   "cv_std": 0.0176
+  },
+  "trained_rows": 4480,
+  "seed": 42,
+  "python": "3.12.3",
+  "sklearn": "1.9.1",
+  "pandas": "3.0.6",
+  "numpy": "2.5.4"
+ }
+}

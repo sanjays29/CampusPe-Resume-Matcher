@@ -1,0 +1,16 @@
+Data Scientist - Analytics Team
+
+We are looking for a Data Scientist to build predictive models for customer retention.
+
+Requirements:
+- 2+ years of experience in applied machine learning
+- Strong Python and SQL skills
+- Hands-on experience with scikit-learn, pandas and statistics
+- Experience with MLflow for experiment tracking
+- Bachelor's degree in Computer Science, Statistics or related field
+
+Nice to have:
+- Experience with Spark, Tableau
+- Knowledge of NLP
+
+Strong communication skills and a team-first attitude.

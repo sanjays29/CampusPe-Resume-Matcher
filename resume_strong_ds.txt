@@ -1,0 +1,18 @@
+Ravi Menon
+ravi.menon@example.com | +91 9876543210 | Bengaluru
+
+Professional Summary
+Data Scientist with 4 years of experience building churn and demand-forecasting models.
+
+Skills
+Python, SQL, scikit-learn, pandas, numpy, statistics, MLflow, Tableau, Git
+
+Work Experience
+Quanta Retail Pvt Ltd - Data Scientist (Jul 2022 - Present)
+- Built churn models with scikit-learn and tracked experiments with MLflow
+- Wrote complex SQL for feature pipelines; dashboards in Tableau
+Orbit Analytics - Data Analyst (Jun 2021 - Jun 2022)
+- Automated reporting using Python and pandas
+
+Education
+B.Tech in Computer Science, 2017 - 2021
